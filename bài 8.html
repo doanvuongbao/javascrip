@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Học JavaScript cùng Bảo</title>
+<body>
+
+<p id="div1"></p>
+  <script>
+
+  let s = "<ol>";
+
+        // Vòng lặp tạo Item
+        for (let i = 1; i <= 3; i++) {
+
+            s += "<li>Item " + i;
+
+            s += "<ul>";
+
+            // Vòng lặp tạo Sub Item
+            for (let j = 1; j <= 3; j++) {
+
+                s += "<li>Sub Item " + i + "." + j + "</li>";
+
+            }
+
+            s += "</ul>";
+            s += "</li>";
+        }
+
+        s += "</ol>";
+
+        // Xuất ra màn hình
+        document.getElementById("div1").innerHTML = s;
+  </script>
+
+</body> 
+</html>

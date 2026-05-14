@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Học JavaScript cùng Bảo</title>
+<body>
+
+  Nhập n:
+    <input type="text" id="txtn">
+
+    <button onclick="xuat()">Xuất</button>
+
+    <hr>
+
+    <div id="div1"></div>
+    <div id="div2"></div>
+    <div id="div3"></div>
+    <div id="div4"></div>
+  <script>
+
+   function xuat() {
+
+            let n = document.getElementById("txtn").value;
+            n = parseInt(n);
+
+            // Kiểm tra số nguyên dương
+            if (Number.isInteger(n) && n > 0) {
+
+                // div1
+                document.getElementById("div1").innerHTML =
+                    "Bạn đã nhập vào n=" + n;
+
+                // div2 xuất dấu *
+                let s1 = "";
+
+                for (let i = 1; i <= n; i++) {
+                    s1 += "*";
+                }
+
+                document.getElementById("div2").innerHTML = s1;
+
+                // div3 xuất button
+                let s2 = "";
+
+                for (let i = 1; i <= n; i++) {
+                    s2 += "<button>Button " + i + "</button> ";
+                }
+
+                document.getElementById("div3").innerHTML = s2;
+
+                // div4 xuất danh sách
+                let s3 = "<ul>";
+
+                for (let i = 1; i <= n; i++) {
+                    s3 += "<li>Item-" + i + "</li>";
+                }
+
+                s3 += "</ul>";
+
+                document.getElementById("div4").innerHTML = s3;
+
+            }
+            else {
+
+                document.getElementById("div1").innerHTML =
+                    "Không phải số nguyên dương";
+
+                document.getElementById("div2").innerHTML = "";
+                document.getElementById("div3").innerHTML = "";
+                document.getElementById("div4").innerHTML = "";
+            }
+        }
+
+
+  </script>
+
+</body> 
+</html>

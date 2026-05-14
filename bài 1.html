@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Học JavaScript cùng Bảo</title>
+<body>
+
+<p id="demo"></p>
+
+<script>
+const myPara = document.getElementById("demo");
+//document.write("Hello Đoàn Vương Bảo");
+myPara.innerHTML = "Hello Vuong Bao!";
+console.log("Hello Bảo từ console");
+window.alert("Hello bạn ");
+let ten = "DOAN VUONG BAO";
+let lop = "CCQ2211D";
+document.getElementById("demo").innerHTML = `Chào bạn:${ten} Bạn thuộc lớp: ${lop}`;
+console.log(lop); 
+alert("Chào bạn!");
+let tenn = prompt(" bạn tên là gì?");
+alert(`Chào mừng ${tenn} đã đến với học lập trình JavaScript!`);
+</script>
+
+</body> 
+</html>

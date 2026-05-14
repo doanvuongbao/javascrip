@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Học JavaScript cùng Bảo</title>
+<body>
+
+<p id="dv1"></p>
+  <script>
+
+  // Tạo chuỗi HTML cho thẻ select
+        let s = "<select>";
+
+        // Vòng lặp for để xuất năm từ 1950 đến 2026
+        for (let i = 1950; i <= 2026; i++) {
+            s = s + "<option>" + i + "</option>";
+        }
+
+        // Đóng thẻ select
+        s = s + "</select>";
+
+        // Xuất ra dv1 bằng innerHTML
+        document.getElementById("dv1").innerHTML = s;
+
+  </script>
+
+</body> 
+</html>

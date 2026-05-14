@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+    </head>
+<body>
+<p id="demo"></p>
+    <script>
+      let aa = prompt("Nhập số thứ nhất (a):");
+    let bb = prompt("Nhập số thứ hai (b):");
+
+    try {
+        // 1 chuyen doi dl
+        let a = Number(aa);
+        let b = Number(bb);
+
+        // 2 Kt ko phai la so
+        if (isNaN(a) || isNaN(b) || aa === "" || bb=== "") {
+            throw new Error("Lỗi: Dữ liệu nhập vào không phải là số!");
+        }
+
+        // 3 Kt so chia  b = 0
+        if (b === 0) {
+            throw new Error("Lỗi: Không thể chia cho số 0!");
+        }
+
+        // 4. tinh ket qua
+        let thuong = a / b;
+        console.log("Kết quả thương 2 số là: " + thuong);
+        alert("Kết quả thương 2 số là: " + thuong);
+
+    } catch (error) {
+        // hien thi loi
+        console.error(error.message);
+        alert(error.message);
+    }
+    console.log("Hoàn thành công việc");
+        alert("Hoàn thành công việc");
+    </script>
+    </body> 
+</html>
